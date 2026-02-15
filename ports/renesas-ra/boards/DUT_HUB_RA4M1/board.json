@@ -1,0 +1,13 @@
+{
+    "deploy": [
+        "../deploy.md"
+    ],
+    "docs": "",
+    "features": [],
+    "images": [],
+    "mcu": "ra4m1",
+    "product": "DUT-HUB-RA4M1",
+    "thumbnail": "",
+    "url": "",
+    "vendor": ""
+}
